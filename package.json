@@ -1,6 +1,6 @@
 {
   "name": "persian-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Zero-dependency Persian toolkit: Jalali dates, Persian digits, numbers to words, national code / mobile / card / Sheba validation.",
   "type": "module",
   "main": "src/index.js",

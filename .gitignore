@@ -1,3 +1,7 @@
 node_modules/
 *.log
 .DS_Store
+.dart_tool/
+pubspec.lock
+vendor/
+composer.lock

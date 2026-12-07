@@ -1,0 +1,8 @@
+{
+  "name": "arrantmarrow/persian-kit",
+  "description": "Zero-dependency Persian toolkit: Jalali dates, Persian digits, numbers to words, national code / mobile / card / Sheba validation.",
+  "type": "library",
+  "license": "MIT",
+  "require": { "php": ">=8.0", "ext-mbstring": "*" },
+  "autoload": { "psr-4": { "PersianKit\\": "src/" } }
+}

@@ -1,0 +1,10 @@
+name: persian_kit
+description: Zero-dependency Persian toolkit - Jalali dates, Persian digits, numbers to words, national code / mobile / card / Sheba validation.
+version: 0.2.0
+repository: https://github.com/arrantmarrow/persian-kit
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.24.0

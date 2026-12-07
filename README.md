@@ -1,6 +1,14 @@
 # persian-kit
 
-کتابخانه‌ی کوچک و بدون وابستگی برای کارهای رایج فارسی‌زبان‌ها در جاوااسکریپت (Node، مرورگر، Nuxt، Vue، React).
+کتابخانه‌ی کوچک و بدون وابستگی برای کارهای رایج فارسی‌زبان‌ها، در سه زبان با یک رفتار یکسان:
+
+| زبان | پوشه | کاربرد |
+|---|---|---|
+| JavaScript / TypeScript | ریشه‌ی مخزن | Node، مرورگر، Nuxt، Vue، React |
+| PHP | `php/` | Laravel، وردپرس |
+| Dart | `dart/` | Flutter |
+
+نمونه‌ها و نام توابع پایین برای JavaScript است. در PHP توابع داخل کلاس‌های `PersianKit\Jalali`، `Digits`، `Words` و `Validate` هستند (مثلاً `Jalali::format($date, 'dddd D MMMM YYYY')`، `Validate::nationalCode('0499370899')`). در Dart نام توابع مثل JavaScript است (`formatJalali`، `isValidNationalCode`، …).
 
 - **تاریخ شمسی:** تبدیل، قالب‌دهی، خواندن متن، سال کبیسه، «۳ ساعت پیش»
 - **اعداد:** ارقام فارسی و عربی، جداکننده‌ی هزارگان، عدد به حروف، مبلغ به حروف
@@ -50,7 +58,27 @@ timeAgo(new Date(Date.now() - 3 * 3600e3)); // ۳ ساعت پیش
 ## اجرای تست
 
 ```bash
-npm test
+npm test                          # JavaScript
+php php/tests/run.php             # PHP
+cd dart && dart test              # Dart
+```
+
+هر سه نسخه با یک فایل تبدیل تاریخ (`fixtures/jalali.json`، ساخته‌شده از `Intl`) تست می‌شوند.
+
+### نصب PHP و Dart
+
+```bash
+composer require arrantmarrow/persian-kit   # پس از ثبت در Packagist؛ فعلاً مخزن را به‌صورت path یا vcs اضافه کنید
+```
+
+در `pubspec.yaml`:
+
+```yaml
+dependencies:
+  persian_kit:
+    git:
+      url: https://github.com/arrantmarrow/persian-kit
+      path: dart
 ```
 
 ## مجوز
