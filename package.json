@@ -1,0 +1,14 @@
+{
+  "name": "persian-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency Persian toolkit: Jalali dates, Persian digits, numbers to words, national code / mobile / card / Sheba validation.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["persian", "farsi", "jalali", "shamsi", "iran", "national-code", "sheba"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
